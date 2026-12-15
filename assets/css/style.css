@@ -181,3 +181,10 @@ dialog#lb form{position:sticky;top:0;display:flex;justify-content:flex-end;paddi
 .totop{color:inherit}
 @media (max-width:560px){.bar nav .li{display:none}}
 @media (prefers-reduced-motion:no-preference){.zoom img{transition:transform .3s}.zoom:hover img{transform:scale(1.015)}}
+
+/* Vidéos de l'étude de cas Enseigna */
+figure.phone{margin-inline:0;justify-items:center}
+figure.phone figcaption{text-align:center}
+.vid{position:relative;width:min(100%,280px)}
+.vid video{display:block;width:100%;height:auto;aspect-ratio:640/1262;background:var(--plate);border-radius:8px}
+.vid-btn{position:absolute;left:10px;bottom:10px;min-height:40px;padding:0 14px;background:var(--paper);border-color:var(--rule)}

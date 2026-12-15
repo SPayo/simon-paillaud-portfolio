@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Simon Paillaud · Product Designer</title>
-<meta name="description" content="Simon Paillaud, UX/UI Product Designer. Redesign of three franchise websites, design system, case study and resume.">
+<meta name="description" content="Simon Paillaud, UX/UI Product Designer. Redesign of three franchise websites, an iOS app concept, design system, case studies and resume.">
 <!-- Pas de référencement par les moteurs de recherche : retire cette ligne si tu veux que le site apparaisse sur Google. -->
 <meta name="robots" content="noindex, nofollow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Simon Paillaud · Product Designer">
-<meta property="og:description" content="UX/UI Product Designer. Case study: redesigning three franchise websites as one journey.">
+<meta property="og:description" content="UX/UI Product Designer. Case studies: three franchise websites as one journey, and Enseigna, an iOS app concept.">
 <meta property="og:image" content="assets/images/cas-accueil.jpg">
 <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -39,6 +39,7 @@
     </div>
     <img class="portrait" src="assets/images/posture%201.png" width="816" height="1080" alt="Portrait de Simon Paillaud">
     <a class="feat" href="#travail"><img src="assets/images/cas-accueil.jpg" alt=""><span class="feat-txt"><span class="label">Étude de cas · 8 min de lecture</span><b>Refonte de trois sites franchise, pensée comme un seul parcours</b><span class="arrow" aria-hidden="true">→</span></span></a>
+    <a class="feat" href="#enseigna"><img src="assets/images/enseigna-carte.jpg" alt=""><span class="feat-txt"><span class="label">Étude de cas · App mobile · 6 min de lecture</span><b>Enseigna, une app pour suivre un projet de franchise, de l'idée à l'ouverture</b><span class="arrow" aria-hidden="true">→</span></span></a>
   </div>
 
   <section id="parcours" aria-labelledby="h-parcours" data-sec="1">
@@ -182,6 +183,110 @@
     </div>
   </section>
 
+  <section id="enseigna" aria-labelledby="h-enseigna" data-sec="5">
+    <div class="sec-head"><h2>Étude de cas</h2><span class="label">App mobile · Projet personnel · 6 min de lecture</span></div>
+
+    <div class="case-intro">
+      <h2 id="h-enseigna">Une app pour suivre un projet de franchise, <span class="serif">de la première idée à l'ouverture.</span></h2>
+      <p class="lede">Après la refonte des sites, j'ai voulu voir ce que deviendrait le parcours dans une application. Enseigna est un concept pour iPhone : j'ai écrit le brief et pris les décisions, Claude Code a écrit le code. Les enseignes, les personnes et les chiffres sont fictifs.</p>
+      <dl class="meta">
+        <div><dt class="label">Mon rôle</dt><dd>Brief, design, décisions produit, validation de chaque phase</dd></div>
+        <div><dt class="label">Durée</dt><dd>10 jours, du 5 au 14 décembre 2026</dd></div>
+        <div><dt class="label">Avec</dt><dd>Claude Code pour le code, Maestro et Jest pour les tests</dd></div>
+        <div><dt class="label">L'app</dt><dd>iPhone, Expo et React Native, installée en version Release sur mon iPhone</dd></div>
+      </dl>
+    </div>
+    <aside class="tldr" aria-labelledby="tldr-e"><p class="label" id="tldr-e">En 30 secondes</p><ul><li><b>Le problème :</b> sur le site, tout s'arrête à la demande de documentation. Le projet du candidat, lui, continue pendant des mois.</li><li><b>Ce que j'ai fait :</b> l'onglet « Mon projet » (suivi de toutes les candidatures, compte à rebours du délai légal, rappels) et un quiz qui explique son score.</li><li><b>Résultat :</b> une app qui tourne hors ligne sur mon iPhone, avec 145 commits, 91 fichiers de tests et 31 parcours automatisés. Aucun test avec de vrais candidats.</li></ul></aside>
+    <nav class="toc" aria-label="Sommaire"><span class="label">Sommaire</span><a href="#cs-e1">Le point de départ</a><a href="#cs-e2">Méthode</a><a href="#cs-e3">Trouver</a><a href="#cs-e4">Suivre</a><a href="#cs-e5">Le délai légal</a><a href="#cs-e6">Les détails</a><a href="#cs-e7">Avec le recul</a></nav>
+
+    <div class="chap" id="cs-e1" data-sec="21">
+      <p class="kicker">Le point de départ</p>
+      <h3>Le site s'arrête à la demande. <span class="serif">Le projet continue.</span></h3>
+      <p>Sur le site, une visite se termine par une demande de documentation. Pour le candidat, c'est le début. Il va contacter d'autres enseignes, aller à des réunions d'information, recevoir le document d'information précontractuelle (le DIP), préparer un rendez-vous à la banque. Je pars du principe que tout ça dure entre 6 et 18 mois, et je suppose que ça finit dans un tableur.</p>
+      <p>C'est ce qui justifie une app plutôt qu'un site : elle devient le carnet de bord du projet. À chaque ouverture, elle répond à deux questions. Qu'est-ce que je dois faire aujourd'hui ? Qu'est-ce qui est nouveau pour moi ?</p>
+      <ul class="pains">
+        <li>Je ne sais pas à quelle enseigne donner suite.</li>
+        <li>Je contacte des enseignes partout (salons, sites, bouche-à-oreille) et rien n'est au même endroit.</li>
+        <li>Je compte de tête le délai avant de pouvoir signer.</li>
+      </ul>
+      <p style="color:var(--muted);font-size:15px">Les trois profils que j'ai imaginés (Claire, en reconversion, Karim, repreneur, et un couple en zone rurale) sont des hypothèses, pas le résultat d'entretiens.</p>
+    </div>
+
+    <div class="chap" id="cs-e2" data-sec="22">
+      <p class="kicker">Méthode</p>
+      <h3>Un brief écrit, puis <span class="serif">une phase à la fois.</span></h3>
+      <p>Je n'ai pas écrit le code. J'ai écrit le brief : les parcours, les écrans, les règles de calcul, le design system et les critères d'acceptation. Claude Code a ensuite travaillé par phases, numérotées de 0 à 12, puis une évolution pour le suivi des candidatures (A0 à A5) et une autre pour les micro-interactions (B).</p>
+      <p>Chaque phase commençait par un plan court que je validais. Elle se terminait par les tests au vert, des captures d'écran, une checklist des critères d'acceptation et la liste des décisions prises. Quand le brief laissait un doute, Claude Code choisissait la solution la plus simple et la notait dans un journal : le contexte, la décision, l'alternative écartée. Je pouvais le relire et changer d'avis.</p>
+      <div class="flow" aria-label="La méthode">
+        <div><span class="label">1</span><b>Brief</b><span>Parcours, écrans, règles</span></div>
+        <div><span class="label">2</span><b>Plan</b><span>Je valide avant le code</span></div>
+        <div><span class="label">3</span><b>Build</b><span>Une phase, des petits commits</span></div>
+        <div><span class="label">4</span><b>Recette</b><span>Tests, captures, checklist</span></div>
+      </div>
+    </div>
+
+    <div class="chap" id="cs-e3" data-sec="23">
+      <p class="kicker">Décision 1 · Trouver</p>
+      <h3>Un quiz qui explique son score, <span class="serif">sans rien cacher.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problème</dt><dd>Un pourcentage de compatibilité sans explication ressemble à une boîte noire. Et demander ses coordonnées avant de montrer le résultat abîme la confiance.</dd></div>
+        <div><dt>Ce que j'ai fait</dt><dd>Un quiz en sept parties, puis un score et quatre voyants : budget, profil, rythme de vie, affinités. Chaque voyant a un état (ok, attention, bloquant), une icône et une raison. Le score reste un guide : une enseigne peu compatible reste accessible.</dd></div>
+        <div><dt>Pourquoi</dt><dd>Un invité voit ses résultats tout de suite. On lui demande ses coordonnées seulement s'il veut les sauvegarder. Sur le site, le résultat passait par un formulaire ; dans l'app, qui est un concept, j'ai pu essayer l'autre sens. Les réponses sur l'état d'esprit ou l'entourage n'entrent pas dans le score : elles deviennent des conseils sous le résultat.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-quiz-poster.jpg" width="640" height="1262" aria-label="Vidéo : le quiz de compatibilité, de la première question à la sélection" data-vid><source src="assets/video/enseigna-quiz.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>Le quiz, de la première question à la sélection · enregistré sur simulateur, données fictives</figcaption></figure>
+    <div class="chap" id="cs-e4" data-sec="24">
+      <p class="kicker">Décision 2 · Suivre</p>
+      <h3>Suivre aussi les candidatures faites <span class="serif">ailleurs.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problème</dt><dd>Dans ma première version, une candidature n'existait que si la demande partait de l'app. Or on contacte des enseignes partout. Le suivi était incomplet, donc on retournait au tableur.</dd></div>
+        <div><dt>Ce que j'ai fait</dt><dd>Un bouton « Ajouter une candidature ». On cherche l'enseigne, ou on la saisit à la main si elle n'est pas dans l'app (elle reçoit alors l'étiquette « Hors Enseigna »). On choisit parmi huit étapes, de « J'ai demandé la documentation » à « J'ai signé le contrat », puis on note la date du dernier échange et la prochaine.</dd></div>
+        <div><dt>Pourquoi</dt><dd>Le candidat déclare, l'app ne devine rien. Ensuite une mise à jour rapide suffit, et l'app propose des rappels qu'on accepte ou non. Si l'enseigne arrive plus tard dans le catalogue, l'app propose de reprendre sa fiche en gardant l'historique.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-candidature-poster.jpg" width="640" height="1262" aria-label="Vidéo : ajout d'une candidature faite hors de l'app" data-vid><source src="assets/video/enseigna-candidature.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>Ajouter une candidature faite hors de l'app · enregistré sur simulateur, données fictives</figcaption></figure>
+    <div class="chap" id="cs-e5" data-sec="25">
+      <p class="kicker">Décision 3 · Le délai légal</p>
+      <h3>Un compte à rebours qui informe, <span class="serif">sans presser.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problème</dt><dd>Après avoir reçu le DIP, la loi impose un délai d'au moins 20 jours avant de signer. On l'ignore, ou on le calcule de tête.</dd></div>
+        <div><dt>Ce que j'ai fait</dt><dd>Quand une candidature passe à « DIP reçu », l'app lance un décompte de 20 jours et propose une liste de vérification du document.</dd></div>
+        <div><dt>Pourquoi</dt><dd>C'est le seul compte à rebours de l'app, et il vient de la loi, pas d'une logique commerciale. Le texte précise que 20 jours sont un minimum, pas une date de signature conseillée : l'app informe, elle ne conseille pas. La permission des notifications se demande à ce moment-là, quand elle a un sens, jamais au premier lancement.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-dip-poster.jpg" width="640" height="1262" aria-label="Vidéo : passage d'une candidature à « DIP reçu » et compte à rebours" data-vid><source src="assets/video/enseigna-dip.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>Passer une candidature à « DIP reçu » · enregistré sur simulateur, données fictives</figcaption></figure>
+    <div class="chap" id="cs-e6" data-sec="26">
+      <p class="kicker">Les détails</p>
+      <h3>Des règles simples pour <span class="serif">ne pas tromper</span> l'utilisateur.</h3>
+      <ul class="pains">
+        <li>Pas de swipe pour écarter une enseigne. Une décision à plusieurs dizaines de milliers d'euros ne se prend pas comme sur une appli de rencontre. J'ai mis un bouton « Pas pour moi », avec une raison facultative, et on peut toujours revenir en arrière.</li>
+        <li>Les deux notes, celle des clients et celle des franchisés, s'affichent toujours ensemble. Sous trois avis, l'app affiche un tiret au lieu d'une note.</li>
+        <li>L'étiquette « Urgente » d'une annonce n'apparaît que si la donnée le justifie. Aucune case n'est cochée d'avance.</li>
+      </ul>
+      <p>L'orange des boutons, repris des maquettes web, avait un contraste de 3,96:1 avec le texte blanc, sous le seuil AA. Je l'ai assombri, il passe à 5,46:1. Plus tard, un audit de l'interface, fait sur le code et sur simulateur, a montré que la couleur de marque et la couleur d'alerte avaient la même valeur, et que le vert servait à trois choses. Maintenant l'orange désigne les actions, l'ocre l'alerte et le vert le succès.</p>
+      <div class="chips" aria-label="Couleurs de l'app">
+        <span class="chip"><i style="background:#C8641F"></i>#C8641F avant · 3,96:1</span>
+        <span class="chip"><i style="background:#A9501A"></i>#A9501A après · 5,46:1</span>
+        <span class="chip"><i style="background:#7A5C00"></i>#7A5C00 alerte</span>
+        <span class="chip"><i style="background:#1E7D4B"></i>#1E7D4B succès</span>
+      </div>
+      <p>Côté mouvement, la règle est la même partout : une animation explique un changement d'état, rien n'est décoratif, et tout respecte « Réduire les animations ».</p>
+    </div>
+
+    <div class="chap" id="cs-e7" data-sec="27">
+      <p class="kicker">Avec le recul</p>
+      <h3>Ce que cette app <span class="serif">ne prouve pas.</span></h3>
+      <p>Elle n'a jamais été testée avec de vrais candidats. Les profils sont des hypothèses, et les objectifs du brief (par exemple la part des utilisateurs qui lancent un outil) sont des cibles de cadrage, mesurées seulement dans le mode démo. Ce ne sont pas des résultats.</p>
+      <p>La recette des cas limites a aussi trouvé des trous. Exemple : une enseigne ajoutée à la main qui arrive ensuite dans le catalogue. Ce cas manquait, il a été ajouté après coup.</p>
+      <p>Une première passe VoiceOver a été faite sur l'iPhone, mais pas la passe complète, et Android n'est pas vérifié. Voilà ce que je ferais ensuite :</p>
+      <ol class="later">
+        <li><span>01</span>Faire tester les trois parcours à de vrais candidats à la franchise.</li>
+        <li><span>02</span>Terminer la passe VoiceOver et vérifier l'app sur Android.</li>
+        <li><span>03</span>Ajouter le mode sombre, prévu dans le brief mais pas fait.</li>
+      </ol>
+    </div>
+  </section>
+
   <section id="contact" class="contact" aria-labelledby="h-contact" data-sec="4">
     <h2 id="h-contact">On en discute ?</h2>
     <p style="color:var(--muted)">Je cherche un poste de Product Designer ou UX/UI. Si vous voulez voir l'étude de cas complète ou le prototype, écrivez-moi.</p>
@@ -192,7 +297,7 @@
   </main>
   <footer>
     <span>Simon Paillaud · 2026 · <a href="#main" class="totop">Retour en haut</a></span>
-    <p>Projet réalisé chez Plus que PRO. Les marques, logos et visuels appartiennent à leurs propriétaires respectifs.</p>
+    <p>Projet réalisé chez Plus que PRO. Les marques, logos et visuels appartiennent à leurs propriétaires respectifs. Enseigna est un concept personnel : la marque, les enseignes, les personnes et les chiffres sont fictifs.</p>
   </footer>
 </div>
 
@@ -217,6 +322,7 @@
     </div>
     <img class="portrait" src="assets/images/posture%201.png" width="816" height="1080" alt="Portrait of Simon Paillaud">
     <a class="feat" href="#travail-en"><img src="assets/images/cas-accueil.jpg" alt=""><span class="feat-txt"><span class="label">Case study · 8 min read</span><b>Redesigning three franchise websites as one journey</b><span class="arrow" aria-hidden="true">→</span></span></a>
+    <a class="feat" href="#enseigna-en"><img src="assets/images/enseigna-carte.jpg" alt=""><span class="feat-txt"><span class="label">Case study · Mobile app · 6 min read</span><b>Enseigna, an app to follow a franchise project from first idea to opening day</b><span class="arrow" aria-hidden="true">→</span></span></a>
   </div>
 
   <section id="parcours-en" aria-labelledby="h-parcours-en" data-sec="1">
@@ -360,6 +466,110 @@
     </div>
   </section>
 
+  <section id="enseigna-en" aria-labelledby="h-enseigna-en" data-sec="5">
+    <div class="sec-head"><h2>Case study</h2><span class="label">Mobile app · Personal project · 6 min read</span></div>
+
+    <div class="case-intro">
+      <h2 id="h-enseigna-en">An app to follow a franchise project, <span class="serif">from first idea to opening day.</span></h2>
+      <p class="lede">After redesigning the websites, I wanted to see what the journey would become in an app. Enseigna is an iPhone concept: I wrote the brief and made the decisions, Claude Code wrote the code. The brands, the people and the figures are fictional.</p>
+      <dl class="meta">
+        <div><dt class="label">My role</dt><dd>Brief, design, product decisions, sign-off on every phase</dd></div>
+        <div><dt class="label">Duration</dt><dd>10 days, from 5 to 14 December 2026</dd></div>
+        <div><dt class="label">With</dt><dd>Claude Code for the code, Maestro and Jest for the tests</dd></div>
+        <div><dt class="label">The app</dt><dd>iPhone, Expo and React Native, installed as a Release build on my iPhone, interface in French</dd></div>
+      </dl>
+    </div>
+    <aside class="tldr" aria-labelledby="tldr-e-en"><p class="label" id="tldr-e-en">In 30 seconds</p><ul><li><b>The problem:</b> on the website, everything stops at the documentation request. The candidate's project keeps going for months.</li><li><b>What I did:</b> a “My project” tab (tracking of every application, countdown for the legal waiting period, reminders) and a quiz that explains its score.</li><li><b>Result:</b> an app that runs offline on my iPhone, with 145 commits, 91 test files and 31 automated flows. No testing with real candidates.</li></ul></aside>
+    <nav class="toc" aria-label="Contents"><span class="label">Contents</span><a href="#cs-e1-en">Starting point</a><a href="#cs-e2-en">Method</a><a href="#cs-e3-en">Find</a><a href="#cs-e4-en">Track</a><a href="#cs-e5-en">Legal delay</a><a href="#cs-e6-en">Details</a><a href="#cs-e7-en">Looking back</a></nav>
+
+    <div class="chap" id="cs-e1-en" data-sec="21">
+      <p class="kicker">Starting point</p>
+      <h3>The website stops at the request. <span class="serif">The project keeps going.</span></h3>
+      <p>On the website, a visit ends with a documentation request. For the candidate, that's the beginning. They will contact other brands, go to information meetings, receive the pre-contractual information document (the DIP), and prepare a meeting with the bank. I assume all of this takes between 6 and 18 months, and that it ends up in a spreadsheet.</p>
+      <p>That's what justifies an app rather than a site: it becomes the project's logbook. Every time you open it, it answers two questions. What do I need to do today? What's new for me?</p>
+      <ul class="pains">
+        <li>I don't know which brand to follow up with.</li>
+        <li>I contact brands everywhere (trade shows, websites, word of mouth) and nothing is in one place.</li>
+        <li>I count the days before I can sign in my head.</li>
+      </ul>
+      <p style="color:var(--muted);font-size:15px">The three profiles I imagined (Claire, changing careers, Karim, taking over an existing business, and a couple in a rural area) are assumptions, not the result of interviews.</p>
+    </div>
+
+    <div class="chap" id="cs-e2-en" data-sec="22">
+      <p class="kicker">Method</p>
+      <h3>A written brief, then <span class="serif">one phase at a time.</span></h3>
+      <p>I didn't write the code. I wrote the brief: the journeys, the screens, the calculation rules, the design system and the acceptance criteria. Claude Code then worked in phases, numbered 0 to 12, followed by one evolution for application tracking (A0 to A5) and another for micro-interactions (B).</p>
+      <p>Each phase started with a short plan that I approved. It ended with passing tests, screenshots, a checklist of acceptance criteria and the list of decisions made. When the brief left room for doubt, Claude Code picked the simplest option and logged it: the context, the decision, the alternative it ruled out. I could read it back and change my mind.</p>
+      <div class="flow" aria-label="The method">
+        <div><span class="label">1</span><b>Brief</b><span>Journeys, screens, rules</span></div>
+        <div><span class="label">2</span><b>Plan</b><span>I approve before the code</span></div>
+        <div><span class="label">3</span><b>Build</b><span>One phase, small commits</span></div>
+        <div><span class="label">4</span><b>Check</b><span>Tests, screenshots, checklist</span></div>
+      </div>
+    </div>
+
+    <div class="chap" id="cs-e3-en" data-sec="23">
+      <p class="kicker">Decision 1 · Find</p>
+      <h3>A quiz that explains its score, <span class="serif">hiding nothing.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problem</dt><dd>A compatibility percentage with no explanation looks like a black box. And asking for contact details before showing the result damages trust.</dd></div>
+        <div><dt>What I did</dt><dd>A quiz in seven parts, then a score and four indicators: budget, profile, lifestyle, affinities. Each indicator has a state (ok, warning, blocking), an icon and a reason. The score stays a guide: a brand with a low match is still accessible.</dd></div>
+        <div><dt>Why</dt><dd>A guest sees their results right away. They're asked for their details only if they want to save them. On the website, the result went through a form; in the app, which is a concept, I could try the other way round. Answers about mindset or family and friends don't count in the score: they become advice under the result.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-quiz-poster.jpg" width="640" height="1262" aria-label="Video: the compatibility quiz, from the first question to the selection" data-vid><source src="assets/video/enseigna-quiz.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>The quiz, from the first question to the selection · recorded in the simulator, fictional data</figcaption></figure>
+    <div class="chap" id="cs-e4-en" data-sec="24">
+      <p class="kicker">Decision 2 · Track</p>
+      <h3>Also track the applications made <span class="serif">elsewhere.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problem</dt><dd>In my first version, an application only existed if the request was sent from the app. But people contact brands everywhere. The tracking was incomplete, so they went back to the spreadsheet.</dd></div>
+        <div><dt>What I did</dt><dd>An “Add an application” button. You search for the brand, or type it in by hand if it isn't in the app (it then gets an “Outside Enseigna” label). You pick one of eight stages, from “I requested the documentation” to “I signed the contract”, then note the date of the last exchange and the next one.</dd></div>
+        <div><dt>Why</dt><dd>The candidate declares, the app doesn't guess. After that a quick update is enough, and the app suggests reminders you can accept or not. If the brand joins the catalogue later, the app offers to switch to its page and keep the history.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-candidature-poster.jpg" width="640" height="1262" aria-label="Video: adding an application made outside the app" data-vid><source src="assets/video/enseigna-candidature.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>Adding an application made outside the app · recorded in the simulator, fictional data</figcaption></figure>
+    <div class="chap" id="cs-e5-en" data-sec="25">
+      <p class="kicker">Decision 3 · The legal delay</p>
+      <h3>A countdown that informs, <span class="serif">without pressure.</span></h3>
+      <dl class="pdw">
+        <div><dt>Problem</dt><dd>After receiving the DIP, the law requires a delay of at least 20 days before signing. People ignore it, or count it in their head.</dd></div>
+        <div><dt>What I did</dt><dd>When an application moves to “DIP received”, the app starts a 20-day countdown and offers a checklist to review the document.</dd></div>
+        <div><dt>Why</dt><dd>It's the only countdown in the app, and it comes from the law, not from a sales tactic. The text states that 20 days is a minimum, not a recommended signing date: the app informs, it doesn't advise. Notification permission is asked at that moment, when it makes sense, never at first launch.</dd></div>
+      </dl>
+    </div>
+    <figure class="phone"><div class="vid"><video muted loop playsinline preload="none" poster="assets/images/enseigna-dip-poster.jpg" width="640" height="1262" aria-label="Video: moving an application to “DIP received” and the countdown" data-vid><source src="assets/video/enseigna-dip.mp4" type="video/mp4"></video><button type="button" class="vid-btn" aria-label="Pause">Pause</button></div><figcaption>Moving an application to “DIP received” · recorded in the simulator, fictional data</figcaption></figure>
+    <div class="chap" id="cs-e6-en" data-sec="26">
+      <p class="kicker">Details</p>
+      <h3>Simple rules to <span class="serif">avoid misleading</span> the user.</h3>
+      <ul class="pains">
+        <li>No swiping to dismiss a brand. A decision worth tens of thousands of euros isn't made like on a dating app. I added a “Not for me” button, with an optional reason, and you can always undo it.</li>
+        <li>The two ratings, one from customers and one from franchisees, always appear together. Under three reviews, the app shows a dash instead of a rating.</li>
+        <li>The “Urgent” label on a listing only appears if the data justifies it. No box is ticked in advance.</li>
+      </ul>
+      <p>The orange of the buttons, taken from the web designs, had a contrast of 3.96:1 with white text, below the AA threshold. I darkened it, and it now reaches 5.46:1. Later, an audit of the interface, done on the code and in the simulator, showed that the brand colour and the warning colour had the same value, and that green was used for three things. Now orange means actions, ochre means warnings and green means success.</p>
+      <div class="chips" aria-label="App colours">
+        <span class="chip"><i style="background:#C8641F"></i>#C8641F before · 3.96:1</span>
+        <span class="chip"><i style="background:#A9501A"></i>#A9501A after · 5.46:1</span>
+        <span class="chip"><i style="background:#7A5C00"></i>#7A5C00 warning</span>
+        <span class="chip"><i style="background:#1E7D4B"></i>#1E7D4B success</span>
+      </div>
+      <p>For motion, the rule is the same everywhere: an animation explains a change of state, nothing is decorative, and everything respects “Reduce Motion”.</p>
+    </div>
+
+    <div class="chap" id="cs-e7-en" data-sec="27">
+      <p class="kicker">Looking back</p>
+      <h3>What this app <span class="serif">doesn't prove.</span></h3>
+      <p>It has never been tested with real candidates. The profiles are assumptions, and the goals in the brief (for example the share of users who run a tool) are framing targets, measured only in demo mode. They aren't results.</p>
+      <p>Checking the edge cases also found gaps. For example: a brand added by hand that later joins the catalogue. That case was missing, and it was added afterwards.</p>
+      <p>A first VoiceOver pass was done on the iPhone, but not the complete one, and Android isn't verified. Here's what I'd do next:</p>
+      <ol class="later">
+        <li><span>01</span>Have real franchise candidates test the three journeys.</li>
+        <li><span>02</span>Finish the VoiceOver pass and check the app on Android.</li>
+        <li><span>03</span>Add dark mode, which was in the brief but isn't done.</li>
+      </ol>
+    </div>
+  </section>
+
   <section id="contact-en" class="contact" aria-labelledby="h-contact-en" data-sec="4">
     <h2 id="h-contact-en">Shall we talk?</h2>
     <p style="color:var(--muted)">I'm looking for a Product Designer or UX/UI role. If you'd like to see the full case study or the prototype, just write to me.</p>
@@ -370,7 +580,7 @@
   </main>
   <footer>
     <span>Simon Paillaud · 2026 · <a href="#main-en" class="totop">Back to top</a></span>
-    <p>Project carried out at Plus que PRO. Brands, logos and visuals belong to their respective owners.</p>
+    <p>Project carried out at Plus que PRO. Brands, logos and visuals belong to their respective owners. Enseigna is a personal concept: the name, the franchise brands in it, the people and the figures are fictional.</p>
   </footer>
 </div>
 

@@ -2,8 +2,8 @@
 (function () {
   var pages = { fr: document.querySelector('[data-lang="fr"]'), en: document.querySelector('[data-lang="en"]') };
   var meta = {
-    fr: { t: 'Simon Paillaud · Product Designer', d: 'Simon Paillaud, Product Designer UX/UI. Refonte de trois sites franchise, design system, étude de cas et CV.' },
-    en: { t: 'Simon Paillaud · Product Designer', d: 'Simon Paillaud, UX/UI Product Designer. Redesign of three franchise websites, design system, case study and resume.' }
+    fr: { t: 'Simon Paillaud · Product Designer', d: 'Simon Paillaud, Product Designer UX/UI. Refonte de trois sites franchise, concept d\'app iOS, design system, études de cas et CV.' },
+    en: { t: 'Simon Paillaud · Product Designer', d: 'Simon Paillaud, UX/UI Product Designer. Redesign of three franchise websites, an iOS app concept, design system, case studies and resume.' }
   };
   var cur = 'en', bars = document.querySelectorAll('.progress');
 
@@ -62,6 +62,24 @@
     });
   });
   lb.addEventListener('click', function (e) { if (e.target === lb) lb.close(); });
+
+  // Vidéos : lecture seulement quand elles sont à l'écran, bouton pause, rien en lecture auto si « Réduire les animations »
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  document.querySelectorAll('video[data-vid]').forEach(function (v) {
+    var btn = v.parentNode.querySelector('.vid-btn'), en = v.closest('.page').dataset.lang === 'en', user = reduce, seen = false;
+    function label() {
+      var t = v.paused ? (en ? 'Play' : 'Lecture') : 'Pause';
+      btn.textContent = t; btn.setAttribute('aria-label', (v.paused ? (en ? 'Play the video' : 'Lancer la vidéo') : (en ? 'Pause the video' : 'Mettre la vidéo en pause')));
+    }
+    function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    v.addEventListener('play', label); v.addEventListener('pause', label); label();
+    btn.addEventListener('click', function () { if (v.paused) { user = false; play(); } else { user = true; v.pause(); } });
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (es) {
+        es.forEach(function (e) { seen = e.isIntersecting; if (seen && !user) play(); else if (!seen) v.pause(); });
+      }, { threshold: 0.5 }).observe(v);
+    }
+  });
 
   // Copie de l'e-mail
   document.querySelectorAll('.copy').forEach(function (b) {
